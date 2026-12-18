@@ -1,0 +1,7 @@
+@Library('my-shared-lib') _
+
+ciPipeline(
+    projectName: 'Amazon-Core',
+    module: 'Amazon/Amazon-Core',
+    artifacts: 'Amazon/Amazon-Core/target/*.jar'
+)

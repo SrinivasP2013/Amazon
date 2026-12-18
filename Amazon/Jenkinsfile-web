@@ -1,0 +1,7 @@
+@Library('my-shared-lib') _
+
+ciPipeline(
+    projectName: 'Amazon-Web',
+    module: 'Amazon/Amazon-Web',
+    artifacts: 'Amazon/Amazon-Web/target/*.war'
+)
